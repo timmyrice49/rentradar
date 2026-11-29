@@ -1,36 +1,39 @@
-last_run: 2026-11-29T03:58:47Z
-commit: 66302656cf6e6414581de067af8e869044adfd85
+last_run: 2026-11-29T13:12:56Z
+commit: 2cae9df13f4244838456b7d9e491cff0d48eb843
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    45     0     0     0      4
-nybits                         y   285     4     1     4      0
+nybits                         y   285     0     0     0      0
 tfcornerstone                  y   122     0     0     0     26
-stuytown                       y   100     0     4     0      0
+stuytown                       y   100     0    78     2      0
 rockrose                       y    48     0     0     0      0
 
 geocoder: 610 cached, 0 fetched, 0 failed, 0 below threshold
 
-pairs found      472  (356 on an exact rent match)
-newly recorded   0
-already measured 450
+pairs found      477  (354 on an exact rent match)
+newly recorded   1
+already measured 453
 unusable         0
-implausible      22  (> 60d apart -- probably not the same apartment)
+implausible      23  (> 60d apart -- probably not the same apartment)
+
+     lead  basis                    match                        listing
+  -909.5h  first_seen->first_seen   building+beds+near-price     625 EAST 14 STREET, New York, NY,  #1C $5,383
 
 == lead time ==
-  measured               156
-  pending                8365
+  measured               157
+  pending                8364
   excluded_mixed_basis   350
   median_hours           2.0
-  mean_hours             -92.9
-  p10_hours              -514.0
+  mean_hours             -98.1
+  p10_hours              -597.7
   p90_hours              12.2
-  share_ahead            0.615
-  share_ahead_24h        0.09
-  share_ahead_72h        0.077
-  basis                  {'first_seen->first_seen': 89, 'listed_at->listed_at': 67}
-  vs                     {'nybits': 506}
+  share_ahead            0.611
+  share_ahead_24h        0.089
+  share_ahead_72h        0.076
+  basis                  {'first_seen->first_seen': 90, 'listed_at->listed_at': 67}
+  vs                     {'nybits': 507}
   caveat                 None
 
 Note: this measures lead over the aggregators listed above, not over StreetEasy.
