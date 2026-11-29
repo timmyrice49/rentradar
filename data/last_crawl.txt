@@ -1,29 +1,26 @@
-last_run: 2026-11-29T13:12:56Z
-commit: 2cae9df13f4244838456b7d9e491cff0d48eb843
+last_run: 2026-11-29T21:30:37Z
+commit: 19591700d9ae835b78f25c504d4228912a1e5cd8
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    45     0     0     0      4
-nybits                         y   285     0     0     0      0
+nybits                         y   279    34     3    43      0
 tfcornerstone                  y   122     0     0     0     26
-stuytown                       y   100     0    78     2      0
-rockrose                       y    48     0     0     0      0
+stuytown                       y   100     0     4     0      0
+rockrose                       y    49     3     1     2      0
 
-geocoder: 610 cached, 0 fetched, 0 failed, 0 below threshold
+geocoder: 605 cached, 0 fetched, 0 failed, 0 below threshold
 
-pairs found      477  (354 on an exact rent match)
-newly recorded   1
-already measured 453
+pairs found      477  (358 on an exact rent match)
+newly recorded   0
+already measured 452
 unusable         0
-implausible      23  (> 60d apart -- probably not the same apartment)
-
-     lead  basis                    match                        listing
-  -909.5h  first_seen->first_seen   building+beds+near-price     625 EAST 14 STREET, New York, NY,  #1C $5,383
+implausible      25  (> 60d apart -- probably not the same apartment)
 
 == lead time ==
   measured               157
-  pending                8364
+  pending                8401
   excluded_mixed_basis   350
   median_hours           2.0
   mean_hours             -98.1
