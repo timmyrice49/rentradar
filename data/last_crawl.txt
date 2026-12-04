@@ -1,39 +1,46 @@
-last_run: 2026-12-03T19:26:41Z
-commit: f00d996799c5b27cc3e74bb0e63fde58b579c47f
+last_run: 2026-12-04T10:00:08Z
+commit: 058589de49450d0e4e1eac13ff9e16a90a24b59d
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    45     0     0     0      4
-nybits                         y   296    52     2    50      0
-tfcornerstone                  y   121     0     0     0     26
-stuytown                       y   100     0    21     1      0
-rockrose                       y    45     1     1     1      0
+nybits                         y   295    53     3    57      0
+tfcornerstone                  y   125    14     8    11     25
+stuytown                       y   100     3     4     3      0
+rockrose                       y    45     0     0     0      0
 
-geocoder: 616 cached, 1 fetched, 0 failed, 0 below threshold
+geocoder: 620 cached, 0 fetched, 0 failed, 0 below threshold
 
-pairs found      478  (358 on an exact rent match)
-newly recorded   1
+pairs found      484  (359 on an exact rent match)
+newly recorded   8
 already measured 451
 unusable         0
-implausible      26  (> 60d apart -- probably not the same apartment)
+implausible      25  (> 60d apart -- probably not the same apartment)
 
      lead  basis                    match                        listing
-   -24.0h  first_seen->listed_at    building+beds+price          47-05 CENTER BOULEVARD, Long Islan #405 $6,375
+   204.5h  listed_at->listed_at     building+beds+price          505 WEST 37 STREET, New York, NY,  #208 $3,860
+   175.3h  listed_at->listed_at     building+beds+near-price     606 WEST 57 STREET, New York, NY,  #1717 $5,175
+     9.2h  listed_at->listed_at     building+beds+price          95 HORATIO STREET, New York, NY, U #230 $6,525
+     9.2h  listed_at->listed_at     building+beds+price          95 HORATIO STREET, New York, NY, U #4B $7,525
+  -591.4h  first_seen->listed_at    building+beds+price          440 EAST 23 STREET, New York, NY,  #0MH $6,538
+  -999.9h  listed_at->listed_at     building+beds+price          606 WEST 57 STREET, New York, NY,  #814 $4,850
+ -1167.7h  listed_at->listed_at     building+beds+near-price     606 WEST 57 STREET, New York, NY,  #1123 $3,840
+ -1167.7h  listed_at->listed_at     building+beds+near-price     606 WEST 57 STREET, New York, NY,  #2916 $4,895
 
 == lead time ==
-  measured               157
-  pending                8650
-  excluded_mixed_basis   351
+  measured               164
+  pending                8712
+  excluded_mixed_basis   352
   median_hours           2.0
-  mean_hours             -98.1
-  p10_hours              -597.7
+  mean_hours             -111.8
+  p10_hours              -820.5
   p90_hours              12.2
-  share_ahead            0.611
-  share_ahead_24h        0.089
-  share_ahead_72h        0.076
-  basis                  {'first_seen->first_seen': 90, 'listed_at->listed_at': 67}
-  vs                     {'nybits': 508}
+  share_ahead            0.61
+  share_ahead_24h        0.098
+  share_ahead_72h        0.085
+  basis                  {'first_seen->first_seen': 90, 'listed_at->listed_at': 74}
+  vs                     {'nybits': 516}
   caveat                 None
 
 Note: this measures lead over the aggregators listed above, not over StreetEasy.
