@@ -1,15 +1,15 @@
 == inventory ==
-  listings_total         9291
-  listings_active        604
-  with_bbl               9190
+  listings_total         9294
+  listings_active        605
+  with_bbl               9193
   with_unit              950
   high_confidence        856
-  events                 38344
+  events                 38361
   distinct_buildings     372
 
 == lead time vs aggregators ==
   measured               164
-  pending                8775
+  pending                8778
   excluded_mixed_basis   352
   median_hours           2.0
   mean_hours             -111.8
@@ -23,15 +23,15 @@
   caveat                 None
 
 == recent crawls ==
+  2026-12-05T09:50:10+00:00  rockrose                 ok=1 raw=46    new=0     
+  2026-12-05T09:50:10+00:00  stuytown                 ok=1 raw=100   new=0     
+  2026-12-05T09:50:09+00:00  tfcornerstone            ok=1 raw=125   new=0     
+  2026-12-05T09:49:23+00:00  nybits                   ok=1 raw=295   new=3     
+  2026-12-05T09:49:21+00:00  nyc_housing_connect      ok=1 raw=45    new=0     
+  2026-12-05T09:49:21+00:00  stonehenge               ok=1 raw=10    new=0     
   2026-12-05T01:40:42+00:00  rockrose                 ok=1 raw=46    new=1     
   2026-12-05T01:40:41+00:00  stuytown                 ok=1 raw=100   new=0     
   2026-12-05T01:40:41+00:00  tfcornerstone            ok=1 raw=125   new=0     
   2026-12-05T01:39:53+00:00  nybits                   ok=1 raw=294   new=15    
   2026-12-05T01:39:52+00:00  nyc_housing_connect      ok=1 raw=45    new=0     
   2026-12-05T01:39:51+00:00  stonehenge               ok=1 raw=10    new=0     
-  2026-12-04T18:56:57+00:00  rockrose                 ok=1 raw=46    new=0     
-  2026-12-04T18:56:56+00:00  stuytown                 ok=1 raw=100   new=5     
-  2026-12-04T18:56:56+00:00  tfcornerstone            ok=1 raw=125   new=0     
-  2026-12-04T18:56:09+00:00  nybits                   ok=1 raw=292   new=42    
-  2026-12-04T18:56:03+00:00  nyc_housing_connect      ok=1 raw=45    new=0     
-  2026-12-04T18:56:03+00:00  stonehenge               ok=1 raw=10    new=0     
