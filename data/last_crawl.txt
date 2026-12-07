@@ -1,29 +1,26 @@
-last_run: 2026-12-06T23:35:22Z
-commit: 6dbc75b95fdf7781018c7421770c7ef0ace552cd
+last_run: 2026-12-07T04:42:03Z
+commit: 0644264f0f1d1884027b5f474e1f751aacc323ec
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
-nyc_housing_connect            n     0     0     0     0      0   nyc_housing_connect: HTTP 503 for https://data.cityofnewyork.us/resource/vy5i-a666.json?%24limit=1000&%24order=lottery_start_date+DESC&%24where=development_type%3D%27Rental%27
-nybits                         y   292     8     1     7      0
+nyc_housing_connect            y    45     0     0     0      4
+nybits                         y   293     2     7     8      0
 tfcornerstone                  y   125     0     0     0     25
 stuytown                       y   100     0     6     0      0
-rockrose                       y    49     0     1     0      0
+rockrose                       y    49     0     0     0      0
 
-geocoder: 575 cached, 1 fetched, 0 failed, 0 below threshold
+geocoder: 622 cached, 0 fetched, 0 failed, 0 below threshold
 
 pairs found      485  (365 on an exact rent match)
-newly recorded   1
-already measured 457
+newly recorded   0
+already measured 458
 unusable         0
 implausible      27  (> 60d apart -- probably not the same apartment)
 
-     lead  basis                    match                        listing
-   287.5h  first_seen->listed_at    building+beds+price          649 EAST 14 STREET, New York, NY,  #2D $5,422
-
 == lead time ==
   measured               164
-  pending                8846
+  pending                8848
   excluded_mixed_basis   355
   median_hours           2.0
   mean_hours             -111.8
