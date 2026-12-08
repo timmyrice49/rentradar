@@ -1,16 +1,16 @@
-last_run: 2026-12-07T16:24:38Z
-commit: 63a87c5b3524e6510c153e4fc348c9a97c239f77
+last_run: 2026-12-08T05:21:47Z
+commit: 605bbe4d151b0a0771eda408dab7277009e32b0c
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
-nyc_housing_connect            n     0     0     0     0      0   nyc_housing_connect: HTTP 503 for https://data.cityofnewyork.us/resource/vy5i-a666.json?%24limit=1000&%24order=lottery_start_date+DESC&%24where=development_type%3D%27Rental%27
-nybits                         y   290     9     5    17      0
+nyc_housing_connect            y    66    26     0    19      3
+nybits                         y   287    51     5    57      0
 tfcornerstone                  y   125     0     0     0     25
-stuytown                       y   100     1    13     2      0
+stuytown                       y   100     0     7     1      0
 rockrose                       y    49     0     0     0      0
 
-geocoder: 574 cached, 0 fetched, 0 failed, 0 below threshold
+geocoder: 584 cached, 53 fetched, 0 failed, 0 below threshold
 
 pairs found      485  (365 on an exact rent match)
 newly recorded   0
@@ -20,7 +20,7 @@ implausible      27  (> 60d apart -- probably not the same apartment)
 
 == lead time ==
   measured               164
-  pending                8858
+  pending                8935
   excluded_mixed_basis   355
   median_hours           2.0
   mean_hours             -111.8
