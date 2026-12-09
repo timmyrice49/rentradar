@@ -1,25 +1,22 @@
-last_run: 2026-12-09T02:41:18Z
-commit: 597e2d9a83c0a267f3249f797c53a68b4872d9a1
+last_run: 2026-12-09T15:34:50Z
+commit: b83740b2009beff22a2161d54060933f7451027d
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    66     0     0     0      3
-nybits                         y   288    46     2    47      0
-tfcornerstone                  y   126     1     0     0     25
-stuytown                       y   100     0     7     1      0
-rockrose                       y    50     1     0     0      0
+nybits                         n     0     0     0     0      0   nybits: HTTP 403 for https://www.nybits.com/search/downtown-manhattan-rentals-studio.html; nybits: HTTP 403 for https://www.nybits.com/search/downtown-manhattan-rentals-1br.html; nybits: HTTP 403 for https://www.nybits.com/search/downtown-manhattan-rentals-2br.html
+tfcornerstone                  y   126     0     0     0     25
+stuytown                       y   100     0    15     2      0
+rockrose                       y    50     0     0     0      0
 
-geocoder: 640 cached, 0 fetched, 0 failed, 0 below threshold
+geocoder: 352 cached, 0 fetched, 0 failed, 0 below threshold
 
-pairs found      486  (366 on an exact rent match)
-newly recorded   1
-already measured 457
+pairs found      486  (365 on an exact rent match)
+newly recorded   0
+already measured 458
 unusable         0
 implausible      28  (> 60d apart -- probably not the same apartment)
-
-     lead  basis                    match                        listing
-    -7.0h  first_seen->listed_at    building+beds+price          47-05 CENTER BOULEVARD, Long Islan #1712 $4,790
 
 == lead time ==
   measured               164
