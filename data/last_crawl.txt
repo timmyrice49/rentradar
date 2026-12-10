@@ -1,5 +1,5 @@
-last_run: 2026-12-09T15:34:50Z
-commit: b83740b2009beff22a2161d54060933f7451027d
+last_run: 2026-12-10T05:59:33Z
+commit: a3ee9080e4ae8628232f92e6ac2c1c64e8c5cc5f
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
@@ -7,21 +7,24 @@ stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    66     0     0     0      3
 nybits                         n     0     0     0     0      0   nybits: HTTP 403 for https://www.nybits.com/search/downtown-manhattan-rentals-studio.html; nybits: HTTP 403 for https://www.nybits.com/search/downtown-manhattan-rentals-1br.html; nybits: HTTP 403 for https://www.nybits.com/search/downtown-manhattan-rentals-2br.html
 tfcornerstone                  y   126     0     0     0     25
-stuytown                       y   100     0    15     2      0
-rockrose                       y    50     0     0     0      0
+stuytown                       y   100     0     6     0      0
+rockrose                       y    52     2     0     0      0
 
-geocoder: 352 cached, 0 fetched, 0 failed, 0 below threshold
+geocoder: 354 cached, 0 fetched, 0 failed, 0 below threshold
 
-pairs found      486  (365 on an exact rent match)
-newly recorded   0
+pairs found      487  (365 on an exact rent match)
+newly recorded   1
 already measured 458
 unusable         0
 implausible      28  (> 60d apart -- probably not the same apartment)
 
+     lead  basis                    match                        listing
+  -757.3h  first_seen->listed_at    building+beds+near-price     666 GREENWICH STREET, New York, NY #306 $8,295
+
 == lead time ==
   measured               164
-  pending                9001
-  excluded_mixed_basis   356
+  pending                9002
+  excluded_mixed_basis   357
   median_hours           2.0
   mean_hours             -111.8
   p10_hours              -820.5
@@ -30,7 +33,7 @@ implausible      28  (> 60d apart -- probably not the same apartment)
   share_ahead_24h        0.098
   share_ahead_72h        0.085
   basis                  {'first_seen->first_seen': 90, 'listed_at->listed_at': 74}
-  vs                     {'nybits': 520}
+  vs                     {'nybits': 521}
   caveat                 None
 
 Note: this measures lead over the aggregators listed above, not over StreetEasy.
