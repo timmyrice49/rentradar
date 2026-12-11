@@ -1,37 +1,37 @@
 == inventory ==
-  listings_total         9626
-  listings_active        611
-  with_bbl               9523
-  with_unit              959
-  high_confidence        864
-  events                 39289
+  listings_total         9699
+  listings_active        606
+  with_bbl               9593
+  with_unit              986
+  high_confidence        888
+  events                 39461
   distinct_buildings     398
 
 == lead time vs aggregators ==
-  measured               164
-  pending                9103
-  excluded_mixed_basis   359
-  median_hours           2.0
-  mean_hours             -111.8
-  p10_hours              -820.5
-  p90_hours              12.2
-  share_ahead            0.61
-  share_ahead_24h        0.098
-  share_ahead_72h        0.085
-  basis                  {'first_seen->first_seen': 90, 'listed_at->listed_at': 74}
-  vs                     {'nybits': 523}
+  measured               181
+  pending                9158
+  excluded_mixed_basis   360
+  median_hours           3.0
+  mean_hours             -109.8
+  p10_hours              -665.8
+  p90_hours              11.5
+  share_ahead            0.635
+  share_ahead_24h        0.088
+  share_ahead_72h        0.077
+  basis                  {'first_seen->first_seen': 90, 'listed_at->listed_at': 91}
+  vs                     {'nybits': 541}
   caveat                 None
 
 == recent crawls ==
+  2026-12-11T11:44:31+00:00  rockrose                 ok=1 raw=51    new=0     
+  2026-12-11T11:44:31+00:00  stuytown                 ok=1 raw=100   new=0     
+  2026-12-11T11:44:30+00:00  tfcornerstone            ok=1 raw=121   new=27    
+  2026-12-11T11:43:42+00:00  nybits                   ok=1 raw=288   new=46    
+  2026-12-11T11:43:42+00:00  nyc_housing_connect      ok=0 raw=0     new=0     nyc_housing_connect: HTTP 503 for https://data.cityofnewyork.us/resource/vy5i-a666.json?%24limit=1000&%24order=lottery_start_date+DESC&%24where=development_type%3D%27Rental%27
+  2026-12-11T11:43:41+00:00  stonehenge               ok=1 raw=10    new=0     
   2026-12-10T22:25:18+00:00  rockrose                 ok=1 raw=52    new=0     
   2026-12-10T22:25:18+00:00  stuytown                 ok=1 raw=100   new=0     
   2026-12-10T22:25:18+00:00  tfcornerstone            ok=1 raw=126   new=0     
   2026-12-10T22:24:08+00:00  nybits                   ok=1 raw=287   new=103   
   2026-12-10T22:24:07+00:00  nyc_housing_connect      ok=1 raw=66    new=0     
   2026-12-10T22:24:07+00:00  stonehenge               ok=1 raw=10    new=0     
-  2026-12-10T05:58:40+00:00  rockrose                 ok=1 raw=52    new=2     
-  2026-12-10T05:58:40+00:00  stuytown                 ok=1 raw=100   new=0     
-  2026-12-10T05:58:40+00:00  tfcornerstone            ok=1 raw=126   new=0     
-  2026-12-10T05:57:53+00:00  nybits                   ok=0 raw=0     new=0     nybits: HTTP 403 for https://www.nybits.com/search/downtown-manhattan-rentals-studio.html; nybits: HTTP 403 for https://www.nybits.com/search/downtown-manhattan-rentals-1br.html; nybits: HTTP 403 for https://www.nybits.com/search/downtown-manhattan-rentals-2br.html
-  2026-12-10T05:57:52+00:00  nyc_housing_connect      ok=1 raw=66    new=0     
-  2026-12-10T05:57:52+00:00  stonehenge               ok=1 raw=10    new=0     

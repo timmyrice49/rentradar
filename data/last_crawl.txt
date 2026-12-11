@@ -1,40 +1,53 @@
-last_run: 2026-12-10T22:26:10Z
-commit: 0cedbe9ef088527a11de81444c040c78dbf0b456
+last_run: 2026-12-11T11:45:23Z
+commit: efb85c96383dd04184e97f0eaabba9fa5820074b
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
-nyc_housing_connect            y    66     0     0     0      3
-nybits                         y   287   103     7   111      0
-tfcornerstone                  y   126     0     0     0     25
-stuytown                       y   100     0    13     0      0
-rockrose                       y    52     0     0     0      0
+nyc_housing_connect            n     0     0     0     0      0   nyc_housing_connect: HTTP 503 for https://data.cityofnewyork.us/resource/vy5i-a666.json?%24limit=1000&%24order=lottery_start_date+DESC&%24where=development_type%3D%27Rental%27
+nybits                         y   288    46     0    45      0
+tfcornerstone                  y   121    27    13    33     24
+stuytown                       y   100     0     6     0      0
+rockrose                       y    51     0     0     1      0
 
-geocoder: 639 cached, 2 fetched, 0 failed, 0 below threshold
+geocoder: 570 cached, 0 fetched, 0 failed, 0 below threshold
 
-pairs found      489  (367 on an exact rent match)
-newly recorded   2
-already measured 459
+pairs found      506  (381 on an exact rent match)
+newly recorded   18
+already measured 458
 unusable         0
-implausible      28  (> 60d apart -- probably not the same apartment)
+implausible      30  (> 60d apart -- probably not the same apartment)
 
      lead  basis                    match                        listing
-   153.4h  first_seen->listed_at    building+beds+near-price     7 PETER COOPER ROAD, New York, NY, #6E $6,870
-   144.5h  first_seen->listed_at    building+beds+price          530 EAST 23 STREET, New York, NY,  #4H $5,739
+    53.1h  first_seen->listed_at    building+beds+price          606 WEST 57 STREET, New York, NY,  #3001 $5,480
+     7.8h  listed_at->listed_at     building+beds+price          200 WEST 26 STREET, New York, NY,  #7L $5,735
+     7.8h  listed_at->listed_at     building+beds+price          4720 CENTER BOULEVARD, Long Island #904 $7,010
+     7.8h  listed_at->listed_at     building+beds+price          2 GOLD STREET, New York, NY, USA #1003 $7,340
+     7.8h  listed_at->listed_at     building+beds+price          2 GOLD STREET, New York, NY, USA #1411 $4,095
+     7.8h  listed_at->listed_at     building+beds+price          2 GOLD STREET, New York, NY, USA #4913 $5,165
+     7.8h  listed_at->listed_at     building+beds+price          455 WEST 37 STREET, New York, NY,  #202 $3,730
+     7.8h  listed_at->listed_at     building+beds+price          455 WEST 37 STREET, New York, NY,  #428 $4,390
+     7.8h  listed_at->listed_at     building+beds+price          455 WEST 37 STREET, New York, NY,  #530 $3,500
+     7.8h  listed_at->listed_at     building+beds+price          455 WEST 37 STREET, New York, NY,  #707 $4,380
+     7.8h  listed_at->listed_at     building+beds+price          455 WEST 37 STREET, New York, NY,  #1704 $4,495
+     7.8h  listed_at->listed_at     building+beds+price          455 WEST 37 STREET, New York, NY,  #1903 $4,600
+     7.8h  listed_at->listed_at     building+beds+price          505 WEST 37 STREET, New York, NY,  #4107 $7,195
+     7.8h  listed_at->listed_at     building+beds+price          4545 CENTER BOULEVARD, Long Island #519 $4,230
+     7.8h  listed_at->listed_at     building+beds+price          4545 CENTER BOULEVARD, Long Island #2913 $5,455
 
 == lead time ==
-  measured               164
-  pending                9103
-  excluded_mixed_basis   359
-  median_hours           2.0
-  mean_hours             -111.8
-  p10_hours              -820.5
-  p90_hours              12.2
-  share_ahead            0.61
-  share_ahead_24h        0.098
-  share_ahead_72h        0.085
-  basis                  {'first_seen->first_seen': 90, 'listed_at->listed_at': 74}
-  vs                     {'nybits': 523}
+  measured               181
+  pending                9158
+  excluded_mixed_basis   360
+  median_hours           3.0
+  mean_hours             -109.8
+  p10_hours              -665.8
+  p90_hours              11.5
+  share_ahead            0.635
+  share_ahead_24h        0.088
+  share_ahead_72h        0.077
+  basis                  {'first_seen->first_seen': 90, 'listed_at->listed_at': 91}
+  vs                     {'nybits': 541}
   caveat                 None
 
 Note: this measures lead over the aggregators listed above, not over StreetEasy.
