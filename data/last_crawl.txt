@@ -1,29 +1,26 @@
-last_run: 2026-12-12T20:12:14Z
-commit: e2bca1825e07359dcabed55098464c059fb3bb40
+last_run: 2026-12-13T08:40:32Z
+commit: ebb82e1eab11baaae7e80a56d22e214ee78aa67b
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    66     0     0     0      3
-nybits                         y   309    29    10    39      0
+nybits                         y   309     3     3     4      0
 tfcornerstone                  y   121     0     0     0     24
-stuytown                       y   100     0    21     1      0
-rockrose                       y    47     1     0     4      0
+stuytown                       y   100     0     7     1      0
+rockrose                       y    47     0     0     0      0
 
 geocoder: 653 cached, 0 fetched, 0 failed, 0 below threshold
 
-pairs found      510  (382 on an exact rent match)
-newly recorded   1
-already measured 478
+pairs found      510  (383 on an exact rent match)
+newly recorded   0
+already measured 479
 unusable         0
 implausible      31  (> 60d apart -- probably not the same apartment)
 
-     lead  basis                    match                        listing
-    -4.0h  first_seen->listed_at    building+beds+price          43-10 CRESCENT STREET, Long Island #4105 $5,387
-
 == lead time ==
   measured               181
-  pending                9287
+  pending                9290
   excluded_mixed_basis   363
   median_hours           3.0
   mean_hours             -109.8
