@@ -1,27 +1,32 @@
-last_run: 2026-12-15T11:38:51Z
-commit: 533d5806a5094c1cd621abe22d2bb72a51a5082a
+last_run: 2026-12-16T05:17:05Z
+commit: 1a5d9345e98ee00dda38d83245ea4273f5c99e42
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    66     0     0     0      3
-nybits                         y   306    51     3    51      0
+nybits                         y   306    80     8    88      0
 tfcornerstone                  y   121     0     0     0     24
-stuytown                       y   100     0     7     1      0
-rockrose                       y    45     0     0     0      0
+stuytown                       y   100     0    16     5      0
+rockrose                       y    46     3     1     2      0
 
-geocoder: 648 cached, 0 fetched, 0 failed, 0 below threshold
+geocoder: 649 cached, 0 fetched, 0 failed, 0 below threshold
 
-pairs found      513  (384 on an exact rent match)
-newly recorded   0
+pairs found      516  (387 on an exact rent match)
+newly recorded   3
 already measured 480
 unusable         0
 implausible      33  (> 60d apart -- probably not the same apartment)
 
+     lead  basis                    match                        listing
+   -10.0h  first_seen->listed_at    building+beds+price          43-22 QUEENS STREET, Long Island C #4811 $3,822
+   -10.0h  first_seen->listed_at    building+beds+price          666 GREENWICH STREET, New York, NY #505 $8,695
+   -10.0h  first_seen->listed_at    building+beds+price          100 JANE STREET, New York, NY, USA #5J $4,950
+
 == lead time ==
   measured               181
-  pending                9390
-  excluded_mixed_basis   364
+  pending                9470
+  excluded_mixed_basis   367
   median_hours           3.0
   mean_hours             -109.8
   p10_hours              -665.8
@@ -30,7 +35,7 @@ implausible      33  (> 60d apart -- probably not the same apartment)
   share_ahead_24h        0.088
   share_ahead_72h        0.077
   basis                  {'first_seen->first_seen': 90, 'listed_at->listed_at': 91}
-  vs                     {'nybits': 545}
+  vs                     {'nybits': 548}
   caveat                 None
 
 Note: this measures lead over the aggregators listed above, not over StreetEasy.
