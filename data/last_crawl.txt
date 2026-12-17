@@ -1,16 +1,16 @@
-last_run: 2026-12-17T10:24:57Z
-commit: 126270042eab13bb138ae9a8f894940cbd3edd3e
+last_run: 2026-12-17T16:52:03Z
+commit: ad526c2557644632ece411cfee4fd1d0a67eb6ae
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    66     0     0     0      3
-nybits                         y   310     0     0     0      0
+nybits                         y   308    46    14    62      0
 tfcornerstone                  y   121     0     0     0     24
-stuytown                       y   100     0     6     0      0
+stuytown                       y   100     0    11     0      0
 rockrose                       y    47     0     0     0      0
 
-geocoder: 654 cached, 0 fetched, 0 failed, 0 below threshold
+geocoder: 651 cached, 1 fetched, 0 failed, 0 below threshold
 
 pairs found      517  (388 on an exact rent match)
 newly recorded   0
@@ -20,7 +20,7 @@ implausible      34  (> 60d apart -- probably not the same apartment)
 
 == lead time ==
   measured               181
-  pending                9551
+  pending                9597
   excluded_mixed_basis   367
   median_hours           3.0
   mean_hours             -109.8
