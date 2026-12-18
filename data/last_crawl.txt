@@ -1,29 +1,26 @@
-last_run: 2026-12-18T17:52:17Z
-commit: 4c6f2bb0bd77985c3ba075cc3c3f86adaa2a976f
+last_run: 2026-12-18T21:48:10Z
+commit: 0bbab5df43cfc55a564b29f428ad490f44fb71fc
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    66     0     0     0      3
-nybits                         y   307    29    11    41      0
+nybits                         y   307    41     0    41      0
 tfcornerstone                  y   110     0     0     0     22
-stuytown                       y   100     1    21     3      0
-rockrose                       y    48     1     0     0      0
+stuytown                       y   100     0     7     1      0
+rockrose                       y    46     0     0     2      0
 
-geocoder: 641 cached, 0 fetched, 0 failed, 0 below threshold
+geocoder: 639 cached, 0 fetched, 0 failed, 0 below threshold
 
 pairs found      531  (399 on an exact rent match)
-newly recorded   1
-already measured 494
+newly recorded   0
+already measured 495
 unusable         0
 implausible      36  (> 60d apart -- probably not the same apartment)
 
-     lead  basis                    match                        listing
-    -2.0h  first_seen->listed_at    building+beds+price          47-05 CENTER BOULEVARD, Long Islan #1904 $4,735
-
 == lead time ==
   measured               190
-  pending                9689
+  pending                9730
   excluded_mixed_basis   373
   median_hours           3.3
   mean_hours             -105.1
