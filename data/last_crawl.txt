@@ -1,39 +1,41 @@
-last_run: 2026-12-18T00:40:23Z
-commit: 354c8b077347dfd82894d20d203b9d1078791579
+last_run: 2026-12-18T05:58:25Z
+commit: ef31ec4db4431fbf9052376e0456068a352fe7e2
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    66     0     0     0      3
-nybits                         y   308    12     0    11      0
-tfcornerstone                  y   121     0     0     0     24
+nybits                         y   308     2     1     3      0
+tfcornerstone                  y   110    19     6    34     22
 stuytown                       y   100     0     6     0      0
-rockrose                       y    47     1     0     2      0
+rockrose                       y    47     0     0     0      0
 
-geocoder: 652 cached, 0 fetched, 0 failed, 0 below threshold
+geocoder: 641 cached, 0 fetched, 0 failed, 0 below threshold
 
-pairs found      520  (390 on an exact rent match)
-newly recorded   1
-already measured 485
+pairs found      526  (389 on an exact rent match)
+newly recorded   3
+already measured 482
 unusable         0
-implausible      34  (> 60d apart -- probably not the same apartment)
+implausible      41  (> 60d apart -- probably not the same apartment)
 
      lead  basis                    match                        listing
-    -2.0h  first_seen->listed_at    building+beds+price          666 GREENWICH STREET, New York, NY #608 $8,495
+  -159.4h  listed_at->listed_at     building+beds+near-price     4545 CENTER BOULEVARD, Long Island #1817 $4,210
+  -830.3h  listed_at->first_seen    building+beds+near-price     4545 CENTER BOULEVARD, Long Island #813 $4,370
+  -830.3h  listed_at->first_seen    building+beds+near-price     4720 CENTER BOULEVARD, Long Island #2908 $4,725
 
 == lead time ==
-  measured               181
-  pending                9625
-  excluded_mixed_basis   370
-  median_hours           3.0
-  mean_hours             -109.8
+  measured               182
+  pending                9643
+  excluded_mixed_basis   372
+  median_hours           2.8
+  mean_hours             -110.1
   p10_hours              -665.8
   p90_hours              11.5
-  share_ahead            0.635
+  share_ahead            0.632
   share_ahead_24h        0.088
   share_ahead_72h        0.077
-  basis                  {'first_seen->first_seen': 90, 'listed_at->listed_at': 91}
-  vs                     {'nybits': 551}
+  basis                  {'first_seen->first_seen': 90, 'listed_at->listed_at': 92}
+  vs                     {'nybits': 554}
   caveat                 None
 
 Note: this measures lead over the aggregators listed above, not over StreetEasy.
