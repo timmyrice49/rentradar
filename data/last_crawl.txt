@@ -1,31 +1,30 @@
-last_run: 2026-12-17T21:02:15Z
-commit: 34d411ad8d9dfb1d4911103a0868ac05200d9b88
+last_run: 2026-12-18T00:40:23Z
+commit: 354c8b077347dfd82894d20d203b9d1078791579
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    66     0     0     0      3
-nybits                         y   307    16     1    18      0
+nybits                         y   308    12     0    11      0
 tfcornerstone                  y   121     0     0     0     24
 stuytown                       y   100     0     6     0      0
-rockrose                       y    48     2     0     1      0
+rockrose                       y    47     1     0     2      0
 
 geocoder: 652 cached, 0 fetched, 0 failed, 0 below threshold
 
-pairs found      519  (389 on an exact rent match)
-newly recorded   2
-already measured 483
+pairs found      520  (390 on an exact rent match)
+newly recorded   1
+already measured 485
 unusable         0
 implausible      34  (> 60d apart -- probably not the same apartment)
 
      lead  basis                    match                        listing
-    -2.0h  first_seen->listed_at    building+beds+price          200 WATER STREET, New York, NY, US #209 $5,820
-  -991.3h  first_seen->listed_at    building+beds+near-price     41 RIVER TERRACE, New York, NY, US #2605 $7,225
+    -2.0h  first_seen->listed_at    building+beds+price          666 GREENWICH STREET, New York, NY #608 $8,495
 
 == lead time ==
   measured               181
-  pending                9613
-  excluded_mixed_basis   369
+  pending                9625
+  excluded_mixed_basis   370
   median_hours           3.0
   mean_hours             -109.8
   p10_hours              -665.8
@@ -34,7 +33,7 @@ implausible      34  (> 60d apart -- probably not the same apartment)
   share_ahead_24h        0.088
   share_ahead_72h        0.077
   basis                  {'first_seen->first_seen': 90, 'listed_at->listed_at': 91}
-  vs                     {'nybits': 550}
+  vs                     {'nybits': 551}
   caveat                 None
 
 Note: this measures lead over the aggregators listed above, not over StreetEasy.
