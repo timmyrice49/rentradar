@@ -1,25 +1,22 @@
-last_run: 2026-12-19T17:20:50Z
-commit: beffabd6f9a3ce915fd11ff76030603804113578
+last_run: 2026-12-19T20:28:34Z
+commit: fdb77ed963a7b2b6760a1a724d85ae7553cf210c
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    66     0     0     0      3
-nybits                         y   306    32    23    55      0
+nybits                         y   306     0     0     0      0
 tfcornerstone                  y   110     0     0     0     22
-stuytown                       y   100     0    21     1      0
-rockrose                       y    48     1     0     0      0
+stuytown                       y   100     0     7     1      0
+rockrose                       y    48     0     0     0      0
 
 geocoder: 640 cached, 0 fetched, 0 failed, 0 below threshold
 
 pairs found      532  (400 on an exact rent match)
-newly recorded   1
-already measured 494
+newly recorded   0
+already measured 495
 unusable         0
 implausible      37  (> 60d apart -- probably not the same apartment)
-
-     lead  basis                    match                        listing
-    -0.0h  first_seen->first_seen   building+beds+price          43-25 HUNTER STREET, Long Island C #3218W $6,169
 
 == lead time ==
   measured               191
