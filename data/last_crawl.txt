@@ -1,11 +1,11 @@
-last_run: 2026-12-19T06:18:21Z
-commit: 479c00ac6fdceba7fb0f74615e5d20eb6a0bf885
+last_run: 2026-12-19T12:41:40Z
+commit: ccf32a12794b65e39b374596e79ec77bd6096246
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    66     0     0     0      3
-nybits                         y   307     3     0     3      0
+nybits                         y   307     0     0     0      0
 tfcornerstone                  y   110     0     0     0     22
 stuytown                       y   100     0     6     0      0
 rockrose                       y    47     0     0     0      0
