@@ -1,33 +1,26 @@
-last_run: 2026-12-24T06:37:24Z
-commit: 15cc7c78bcb59deee6693a980d87dac13d8259e0
+last_run: 2026-12-24T14:26:58Z
+commit: 7385c23b8d8f7eb2cc5c6d00f0003d3032e733ac
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    66     0     0     0      3
-nybits                         y   300     2     0     2      0
-tfcornerstone                  y   113    16    12    17     26
-stuytown                       y   100     0     4     0      0
+nybits                         y   299    10     2    13      0
+tfcornerstone                  y   113     0     0     0     26
+stuytown                       y   100     0    23     1      0
 rockrose                       y    48     0     0     0      0
 
-geocoder: 637 cached, 0 fetched, 0 failed, 0 below threshold
+geocoder: 636 cached, 0 fetched, 0 failed, 0 below threshold
 
-pairs found      542  (400 on an exact rent match)
-newly recorded   5
-already measured 497
+pairs found      542  (399 on an exact rent match)
+newly recorded   0
+already measured 502
 unusable         0
 implausible      40  (> 60d apart -- probably not the same apartment)
 
-     lead  basis                    match                        listing
-  -302.8h  listed_at->listed_at     building+beds+near-price     4545 CENTER BOULEVARD, Long Island #2421 $7,825
-  -662.9h  listed_at->listed_at     building+beds+near-price     606 WEST 57 STREET, New York, NY,  #1016 $4,895
-  -662.9h  listed_at->listed_at     building+beds+near-price     505 WEST 37 STREET, New York, NY,  #512 $3,845
- -1311.5h  listed_at->listed_at     building+beds+near-price     4545 CENTER BOULEVARD, Long Island #1605 $4,210
- -1311.5h  listed_at->listed_at     building+beds+near-price     4610 CENTER BOULEVARD, Long Island #1217 $4,210
-
 == lead time ==
   measured               197
-  pending                10091
+  pending                10101
   excluded_mixed_basis   375
   median_hours           3.0
   mean_hours             -123.0
