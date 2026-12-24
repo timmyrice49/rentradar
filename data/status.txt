@@ -1,15 +1,15 @@
 == inventory ==
-  listings_total         10636
-  listings_active        606
-  with_bbl               10528
-  with_unit              1033
-  high_confidence        933
-  events                 42134
+  listings_total         10645
+  listings_active        605
+  with_bbl               10537
+  with_unit              1034
+  high_confidence        934
+  events                 42171
   distinct_buildings     429
 
 == lead time vs aggregators ==
   measured               192
-  pending                10069
+  pending                10078
   excluded_mixed_basis   375
   median_hours           3.1
   mean_hours             -104.0
@@ -23,15 +23,15 @@
   caveat                 None
 
 == recent crawls ==
+  2026-12-24T00:26:09+00:00  rockrose                 ok=1 raw=48    new=1     
+  2026-12-24T00:26:09+00:00  stuytown                 ok=1 raw=100   new=0     
+  2026-12-24T00:26:08+00:00  tfcornerstone            ok=1 raw=110   new=0     
+  2026-12-24T00:25:22+00:00  nybits                   ok=1 raw=300   new=8     
+  2026-12-24T00:25:20+00:00  nyc_housing_connect      ok=1 raw=66    new=0     
+  2026-12-24T00:25:20+00:00  stonehenge               ok=1 raw=10    new=0     
   2026-12-23T20:07:25+00:00  rockrose                 ok=1 raw=48    new=1     
   2026-12-23T20:07:25+00:00  stuytown                 ok=1 raw=100   new=0     
   2026-12-23T20:07:25+00:00  tfcornerstone            ok=1 raw=110   new=0     
   2026-12-23T20:06:38+00:00  nybits                   ok=1 raw=301   new=63    
   2026-12-23T20:06:37+00:00  nyc_housing_connect      ok=1 raw=66    new=0     
   2026-12-23T20:06:37+00:00  stonehenge               ok=1 raw=10    new=0     
-  2026-12-23T14:25:13+00:00  rockrose                 ok=1 raw=47    new=0     
-  2026-12-23T14:25:12+00:00  stuytown                 ok=1 raw=100   new=0     
-  2026-12-23T14:25:12+00:00  tfcornerstone            ok=1 raw=110   new=0     
-  2026-12-23T14:24:26+00:00  nybits                   ok=1 raw=300   new=25    
-  2026-12-23T14:24:25+00:00  nyc_housing_connect      ok=1 raw=66    new=0     
-  2026-12-23T14:24:25+00:00  stonehenge               ok=1 raw=10    new=0     
