@@ -4,7 +4,7 @@
   with_bbl               10627
   with_unit              1050
   high_confidence        944
-  events                 42517
+  events                 42523
   distinct_buildings     429
 
 == lead time vs aggregators ==
@@ -23,15 +23,15 @@
   caveat                 None
 
 == recent crawls ==
+  2026-12-26T00:13:41+00:00  rockrose                 ok=1 raw=47    new=0     
+  2026-12-26T00:13:40+00:00  stuytown                 ok=1 raw=100   new=0     
+  2026-12-26T00:13:40+00:00  tfcornerstone            ok=1 raw=113   new=0     
+  2026-12-26T00:12:53+00:00  nybits                   ok=1 raw=303   new=0     
+  2026-12-26T00:12:52+00:00  nyc_housing_connect      ok=1 raw=66    new=0     
+  2026-12-26T00:12:52+00:00  stonehenge               ok=1 raw=10    new=0     
   2026-12-25T20:14:04+00:00  rockrose                 ok=1 raw=47    new=0     
   2026-12-25T20:14:03+00:00  stuytown                 ok=1 raw=100   new=0     
   2026-12-25T20:14:02+00:00  tfcornerstone            ok=1 raw=113   new=0     
   2026-12-25T20:13:16+00:00  nybits                   ok=1 raw=303   new=23    
   2026-12-25T20:13:15+00:00  nyc_housing_connect      ok=1 raw=66    new=0     
   2026-12-25T20:13:14+00:00  stonehenge               ok=1 raw=10    new=0     
-  2026-12-25T14:38:08+00:00  rockrose                 ok=1 raw=47    new=0     
-  2026-12-25T14:38:07+00:00  stuytown                 ok=1 raw=100   new=0     
-  2026-12-25T14:38:07+00:00  tfcornerstone            ok=1 raw=113   new=0     
-  2026-12-25T14:37:20+00:00  nybits                   ok=1 raw=303   new=15    
-  2026-12-25T14:37:20+00:00  nyc_housing_connect      ok=1 raw=66    new=0     
-  2026-12-25T14:37:20+00:00  stonehenge               ok=1 raw=10    new=0     
