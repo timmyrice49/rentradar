@@ -1,14 +1,14 @@
-last_run: 2026-12-26T21:59:56Z
-commit: 39492a639eed850877678cf14cd81715af015e93
+last_run: 2026-12-27T01:23:29Z
+commit: 845ecea4be48e3e15e586567edeab3732b3c9ef1
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    66     0     0     0      3
-nybits                         y   304     8     1     8      0
+nybits                         y   304     0     0     0      0
 tfcornerstone                  y   113     0     0     0     26
 stuytown                       y   100     0     6     0      0
-rockrose                       y    43     0     0     3      0
+rockrose                       y    43     0     0     0      0
 
 geocoder: 636 cached, 0 fetched, 0 failed, 0 below threshold
 
