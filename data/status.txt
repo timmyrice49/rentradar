@@ -1,16 +1,16 @@
 == inventory ==
-  listings_total         10805
+  listings_total         10806
   listings_active        607
-  with_bbl               10691
-  with_unit              1050
-  high_confidence        944
-  events                 42790
+  with_bbl               10692
+  with_unit              1051
+  high_confidence        945
+  events                 42796
   distinct_buildings     429
 
 == lead time vs aggregators ==
   measured               197
   pending                10233
-  excluded_mixed_basis   375
+  excluded_mixed_basis   376
   median_hours           3.0
   mean_hours             -123.0
   p10_hours              -820.5
@@ -19,19 +19,19 @@
   share_ahead_24h        0.081
   share_ahead_72h        0.071
   basis                  {'first_seen->first_seen': 92, 'listed_at->listed_at': 105}
-  vs                     {'nybits': 572}
+  vs                     {'nybits': 573}
   caveat                 None
 
 == recent crawls ==
+  2026-12-28T11:39:11+00:00  rockrose                 ok=1 raw=43    new=0     
+  2026-12-28T11:39:11+00:00  stuytown                 ok=1 raw=100   new=1     
+  2026-12-28T11:39:11+00:00  tfcornerstone            ok=1 raw=113   new=0     
+  2026-12-28T11:38:24+00:00  nybits                   ok=1 raw=304   new=0     
+  2026-12-28T11:38:23+00:00  nyc_housing_connect      ok=1 raw=66    new=0     
+  2026-12-28T11:38:22+00:00  stonehenge               ok=1 raw=10    new=0     
   2026-12-28T03:09:32+00:00  rockrose                 ok=1 raw=43    new=0     
   2026-12-28T03:09:31+00:00  stuytown                 ok=1 raw=100   new=0     
   2026-12-28T03:09:31+00:00  tfcornerstone            ok=1 raw=113   new=0     
   2026-12-28T03:08:44+00:00  nybits                   ok=1 raw=304   new=2     
   2026-12-28T03:08:43+00:00  nyc_housing_connect      ok=1 raw=66    new=0     
   2026-12-28T03:08:43+00:00  stonehenge               ok=1 raw=10    new=0     
-  2026-12-27T23:18:40+00:00  rockrose                 ok=1 raw=43    new=0     
-  2026-12-27T23:18:40+00:00  stuytown                 ok=1 raw=100   new=0     
-  2026-12-27T23:18:40+00:00  tfcornerstone            ok=1 raw=113   new=0     
-  2026-12-27T23:17:53+00:00  nybits                   ok=1 raw=303   new=4     
-  2026-12-27T23:17:52+00:00  nyc_housing_connect      ok=1 raw=66    new=0     
-  2026-12-27T23:17:52+00:00  stonehenge               ok=1 raw=10    new=0     

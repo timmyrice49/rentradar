@@ -1,27 +1,30 @@
-last_run: 2026-12-28T03:10:15Z
-commit: a1017ff584a2938a755f5344ddea08cdf747d4d7
+last_run: 2026-12-28T11:39:55Z
+commit: 78a1d3f86abfa167235a61c11f39ad87ae29d83e
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    66     0     0     0      3
-nybits                         y   304     2     1     2      0
+nybits                         y   304     0     0     0      0
 tfcornerstone                  y   113     0     0     0     26
-stuytown                       y   100     0     4     0      0
+stuytown                       y   100     1     4     1      0
 rockrose                       y    43     0     0     0      0
 
 geocoder: 636 cached, 0 fetched, 0 failed, 0 below threshold
 
-pairs found      546  (400 on an exact rent match)
-newly recorded   0
+pairs found      547  (400 on an exact rent match)
+newly recorded   1
 already measured 503
 unusable         0
 implausible      43  (> 60d apart -- probably not the same apartment)
 
+     lead  basis                    match                        listing
+   -43.5h  first_seen->listed_at    building+beds+near-price     7 PETER COOPER ROAD, New York, NY, #4E $6,570
+
 == lead time ==
   measured               197
   pending                10233
-  excluded_mixed_basis   375
+  excluded_mixed_basis   376
   median_hours           3.0
   mean_hours             -123.0
   p10_hours              -820.5
@@ -30,7 +33,7 @@ implausible      43  (> 60d apart -- probably not the same apartment)
   share_ahead_24h        0.081
   share_ahead_72h        0.071
   basis                  {'first_seen->first_seen': 92, 'listed_at->listed_at': 105}
-  vs                     {'nybits': 572}
+  vs                     {'nybits': 573}
   caveat                 None
 
 Note: this measures lead over the aggregators listed above, not over StreetEasy.
