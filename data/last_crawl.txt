@@ -1,29 +1,26 @@
-last_run: 2026-12-28T11:39:55Z
-commit: 78a1d3f86abfa167235a61c11f39ad87ae29d83e
+last_run: 2026-12-28T21:44:20Z
+commit: 9698e573b0c718148a05866e250b5767b3f96bb2
 
 source                        ok   raw   new   upd  gone  nogeo
 --------------------------------------------------------------
 stonehenge                     y    10     0     0     0      0
 nyc_housing_connect            y    66     0     0     0      3
-nybits                         y   304     0     0     0      0
+nybits                         y   302    41     6    49      0
 tfcornerstone                  y   113     0     0     0     26
-stuytown                       y   100     1     4     1      0
+stuytown                       y   100     0    26     0      0
 rockrose                       y    43     0     0     0      0
 
-geocoder: 636 cached, 0 fetched, 0 failed, 0 below threshold
+geocoder: 634 cached, 0 fetched, 0 failed, 0 below threshold
 
 pairs found      547  (400 on an exact rent match)
-newly recorded   1
-already measured 503
+newly recorded   0
+already measured 504
 unusable         0
 implausible      43  (> 60d apart -- probably not the same apartment)
 
-     lead  basis                    match                        listing
-   -43.5h  first_seen->listed_at    building+beds+near-price     7 PETER COOPER ROAD, New York, NY, #4E $6,570
-
 == lead time ==
   measured               197
-  pending                10233
+  pending                10274
   excluded_mixed_basis   376
   median_hours           3.0
   mean_hours             -123.0
